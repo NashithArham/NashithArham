@@ -18,7 +18,7 @@ Extends a public tutorial from two classes to four. The fine-tuned ResNet-18 get
 
 **AI Engineer Trainee, Flutions** (June to December 2025)
 
-- Developed a small language model (under 1 billion parameters), pretrained on Quran, hadith and tafsir texts and fine-tuned for question answering
+- Fine-tuned a small language model (under 1 billion parameters) on Quran, hadith and tafsir texts for question answering
 - Built a multi-agent retrieval system around it with LangChain, RAG pipelines and vector databases
 
 **IT Intern, APT Skills Software Services** (September to October 2024)
