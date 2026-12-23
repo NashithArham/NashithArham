@@ -1,39 +1,19 @@
 # Hi, I'm Nashith
 
-I build AI systems with language models, from fine-tuning small models to RAG pipelines and multi-agent retrieval. I'm doing my M.Sc. in Computer Science at Philipps-Universität Marburg, focusing on machine learning, deep learning and foundation models.
+I'm a Master's student in Computer Science in Marburg. I like finding out whether a model really works or only looks like it does.
 
-**I'm looking for a Werkstudent position in data or machine learning.** I can start immediately and work 20 hours a week, remote, hybrid or on-site. I speak fluent English (C1) and basic German (A2).
+## What I've built
 
-## Projects
+**[Amazon review sentiment](https://github.com/NashithArham/amazon-review-sentiment)**<br>
+Almost a third of these 568,454 reviews turned out to be copies. Leave them in, and the model's score rises from 0.69 to 0.78 without it getting any better.<br>
+`SQL` `Python` `scikit-learn`
 
-**[Amazon review sentiment](https://github.com/NashithArham/amazon-review-sentiment)** (SQL, Python, scikit-learn)
+**[Chicken disease classification](https://github.com/NashithArham/Chicken-Disease-Classification)**<br>
+A ResNet-18 that recognises three diseases from photos with 97% accuracy. On lab-confirmed photos it's 88%, and that's the number I'd trust.<br>
+`PyTorch` `Computer vision`
 
-Analyses 568,454 reviews and shows how repeated reviews inflate a model's score from 0.69 to 0.78.
+## Looking for
 
-**[Chicken disease classification](https://github.com/NashithArham/Chicken-Disease-Classification)** (PyTorch)
+A **Werkstudent position in data or machine learning**: 20 hours a week, starting now, remote, hybrid or on-site.
 
-Extends a public tutorial from two classes to four. The fine-tuned ResNet-18 gets 97% of the test photos right, against 84% for the tutorial's model.
-
-## Experience
-
-**AI Engineer Trainee, Flutions** (June to December 2025)
-
-- Fine-tuned a small language model (under 1 billion parameters) on Quran, hadith and tafsir texts for question answering
-- Built a multi-agent Quran assistant with LangChain that answers from public Quran and prayer-time APIs
-
-**IT Intern, APT Skills Software Services** (September to October 2024)
-
-- Built a CI/CD pipeline with Jenkins and Groovy
-- Wrote a Python tool that converts RTF files to JSON for automated data extraction
-
-## Research
-
-**[Feathered Diagnose: Smart Disease Classification in Chickens Using Deep Learning and MLOps](https://doi.org/10.1007/978-3-031-82389-3_27)**
-
-Co-author, published by Springer in 2025. The paper covers image-based disease detection in chickens using convolutional neural networks.
-
-## Tools
-
-- **Languages:** Python, SQL, C++
-- **Machine learning:** PyTorch, Hugging Face Transformers, scikit-learn, LangChain, OpenCV
-- **Engineering:** Docker, Git, Jenkins, Pinecone
+Before Marburg, I fine-tuned a small language model at Flutions and co-authored [a paper on detecting poultry diseases from images](https://doi.org/10.1007/978-3-031-82389-3_27). There's more on [LinkedIn](https://www.linkedin.com/in/nashith-arham/).
